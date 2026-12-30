@@ -1,0 +1,362 @@
+[
+  {
+    "stop_id": "osm_node_2633282439",
+    "stop_name": "Railway Station",
+    "latitude": 19.860533,
+    "longitude": 75.310704,
+    "source_url": "https://www.openstreetmap.org/node/2633282439",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_2633282439"
+  },
+  {
+    "stop_id": "osm_node_2633517184",
+    "stop_name": "Shendra Stop",
+    "latitude": 19.865661,
+    "longitude": 75.471069,
+    "source_url": "https://www.openstreetmap.org/node/2633517184",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_2633517184"
+  },
+  {
+    "stop_id": "osm_node_2634057002",
+    "stop_name": "Agrasen Chowk",
+    "latitude": 19.874518,
+    "longitude": 75.362663,
+    "source_url": "https://www.openstreetmap.org/node/2634057002",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_2634057002"
+  },
+  {
+    "stop_id": "osm_node_3306485711",
+    "stop_name": "Harsul T-point Bus Stop",
+    "latitude": 19.914579,
+    "longitude": 75.351866,
+    "source_url": "https://www.openstreetmap.org/node/3306485711",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_3306485711"
+  },
+  {
+    "stop_id": "osm_node_4133870462",
+    "stop_name": "Daulatabad",
+    "latitude": 19.939473,
+    "longitude": 75.21997,
+    "source_url": "https://www.openstreetmap.org/node/4133870462",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_4133870462"
+  },
+  {
+    "stop_id": "osm_node_4293342347",
+    "stop_name": "Easy Day Mall",
+    "latitude": 19.857446,
+    "longitude": 75.336206,
+    "source_url": "https://www.openstreetmap.org/node/4293342347",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_4293342347"
+  },
+  {
+    "stop_id": "osm_node_4849889323",
+    "stop_name": "Jeep To Ellora Etc",
+    "latitude": 19.872607,
+    "longitude": 75.313825,
+    "source_url": "https://www.openstreetmap.org/node/4849889323",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_4849889323"
+  },
+  {
+    "stop_id": "osm_node_7668768667",
+    "stop_name": "Easy Day Mall Bus Stop",
+    "latitude": 19.857689,
+    "longitude": 75.33582,
+    "source_url": "https://www.openstreetmap.org/node/7668768667",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_7668768667"
+  },
+  {
+    "stop_id": "osm_node_13244930879",
+    "stop_name": "Kotla Colony",
+    "latitude": 19.872228,
+    "longitude": 75.324224,
+    "source_url": "https://www.openstreetmap.org/node/13244930879",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_13244930879"
+  },
+  {
+    "stop_id": "osm_node_13244987645",
+    "stop_name": "Godavari Patbandhare",
+    "latitude": 19.875913,
+    "longitude": 75.342559,
+    "source_url": "https://www.openstreetmap.org/node/13244987645",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_13244987645"
+  },
+  {
+    "stop_id": "osm_node_13245032804",
+    "stop_name": "Nagar Naka",
+    "latitude": 19.876717,
+    "longitude": 75.299833,
+    "source_url": "https://www.openstreetmap.org/node/13245032804",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_13245032804"
+  },
+  {
+    "stop_id": "osm_node_13245033254",
+    "stop_name": "Nagar Naka",
+    "latitude": 19.876347,
+    "longitude": 75.301446,
+    "source_url": "https://www.openstreetmap.org/node/13245033254",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_13245033254"
+  },
+  {
+    "stop_id": "osm_node_13246290050",
+    "stop_name": "Dhoot Hospital",
+    "latitude": 19.871705,
+    "longitude": 75.387108,
+    "source_url": "https://www.openstreetmap.org/node/13246290050",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_13246290050"
+  },
+  {
+    "stop_id": "osm_node_13246292160",
+    "stop_name": "Airport",
+    "latitude": 19.869543,
+    "longitude": 75.396569,
+    "source_url": "https://www.openstreetmap.org/node/13246292160",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_13246292160"
+  },
+  {
+    "stop_id": "osm_node_13246323845",
+    "stop_name": "Sanya Nagar",
+    "latitude": 19.87244,
+    "longitude": 75.380689,
+    "source_url": "https://www.openstreetmap.org/node/13246323845",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_13246323845"
+  },
+  {
+    "stop_id": "osm_node_14040965702",
+    "stop_name": "Pir Bazar",
+    "latitude": 19.862092,
+    "longitude": 75.327929,
+    "source_url": "https://www.openstreetmap.org/node/14040965702",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_14040965702"
+  },
+  {
+    "stop_id": "osm_node_14041611586",
+    "stop_name": "CIDCO",
+    "latitude": 19.874081,
+    "longitude": 75.367249,
+    "source_url": "https://www.openstreetmap.org/node/14041611586",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_14041611586"
+  },
+  {
+    "stop_id": "osm_node_14041627514",
+    "stop_name": "Jawahar Nagar",
+    "latitude": 19.864927,
+    "longitude": 75.348674,
+    "source_url": "https://www.openstreetmap.org/node/14041627514",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_14041627514"
+  },
+  {
+    "stop_id": "osm_node_14046218388",
+    "stop_name": "Kalda Corner",
+    "latitude": 19.870446,
+    "longitude": 75.336036,
+    "source_url": "https://www.openstreetmap.org/node/14046218388",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_14046218388"
+  },
+  {
+    "stop_id": "osm_node_14046218396",
+    "stop_name": "Mahavir Chowk",
+    "latitude": 19.873868,
+    "longitude": 75.316119,
+    "source_url": "https://www.openstreetmap.org/node/14046218396",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_14046218396"
+  },
+  {
+    "stop_id": "osm_node_14046229010",
+    "stop_name": "Mill Corner",
+    "latitude": 19.884892,
+    "longitude": 75.317572,
+    "source_url": "https://www.openstreetmap.org/node/14046229010",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_14046229010"
+  },
+  {
+    "stop_id": "osm_node_14048000517",
+    "stop_name": "Sutgirni Chowk",
+    "latitude": 19.859043,
+    "longitude": 75.34615,
+    "source_url": "https://www.openstreetmap.org/node/14048000517",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_14048000517"
+  },
+  {
+    "stop_id": "osm_node_14087470131",
+    "stop_name": "Agrasen Chowk",
+    "latitude": 19.874955,
+    "longitude": 75.361283,
+    "source_url": "https://www.openstreetmap.org/node/14087470131",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_14087470131"
+  },
+  {
+    "stop_id": "osm_node_14087893608",
+    "stop_name": "High Court",
+    "latitude": 19.87472,
+    "longitude": 75.359445,
+    "source_url": "https://www.openstreetmap.org/node/14087893608",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_14087893608"
+  },
+  {
+    "stop_id": "osm_node_14087893622",
+    "stop_name": "High Court",
+    "latitude": 19.87498,
+    "longitude": 75.358464,
+    "source_url": "https://www.openstreetmap.org/node/14087893622",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_14087893622"
+  },
+  {
+    "stop_id": "osm_node_14087893625",
+    "stop_name": "Seven Hill",
+    "latitude": 19.874157,
+    "longitude": 75.352188,
+    "source_url": "https://www.openstreetmap.org/node/14087893625",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_14087893625"
+  },
+  {
+    "stop_id": "osm_node_14089349409",
+    "stop_name": "Doodh Dairy",
+    "latitude": 19.874774,
+    "longitude": 75.333553,
+    "source_url": "https://www.openstreetmap.org/node/14089349409",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_14089349409"
+  },
+  {
+    "stop_id": "osm_node_14089978921",
+    "stop_name": "Godavari Patbandhare",
+    "latitude": 19.876226,
+    "longitude": 75.342602,
+    "source_url": "https://www.openstreetmap.org/node/14089978921",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_14089978921"
+  },
+  {
+    "stop_id": "osm_node_14091838740",
+    "stop_name": "SBOA School",
+    "latitude": 19.910799,
+    "longitude": 75.352953,
+    "source_url": "https://www.openstreetmap.org/node/14091838740",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_14091838740"
+  },
+  {
+    "stop_id": "osm_node_14091838743",
+    "stop_name": "Jaiswal Hall Chowk",
+    "latitude": 19.90504,
+    "longitude": 75.356867,
+    "source_url": "https://www.openstreetmap.org/node/14091838743",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_14091838743"
+  },
+  {
+    "stop_id": "osm_node_14091842309",
+    "stop_name": "Jaiswal Hall Chowk",
+    "latitude": 19.904315,
+    "longitude": 75.357705,
+    "source_url": "https://www.openstreetmap.org/node/14091842309",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_14091842309"
+  },
+  {
+    "stop_id": "osm_node_14091842353",
+    "stop_name": "Wockhardt Chowk",
+    "latitude": 19.886619,
+    "longitude": 75.365332,
+    "source_url": "https://www.openstreetmap.org/node/14091842353",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_14091842353"
+  },
+  {
+    "stop_id": "osm_node_14094053722",
+    "stop_name": "Shanoor Miya Darga",
+    "latitude": 19.858699,
+    "longitude": 75.334554,
+    "source_url": "https://www.openstreetmap.org/node/14094053722",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_node_14094053722"
+  },
+  {
+    "stop_id": "osm_way_257968859",
+    "stop_name": "Aurangabad Central Bus Station",
+    "latitude": 19.880991,
+    "longitude": 75.31671,
+    "source_url": "https://www.openstreetmap.org/way/257968859",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_way_257968859"
+  },
+  {
+    "stop_id": "osm_way_452849738",
+    "stop_name": "CIDCO Bus Station",
+    "latitude": 19.875452,
+    "longitude": 75.367082,
+    "source_url": "https://www.openstreetmap.org/way/452849738",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_way_452849738"
+  },
+  {
+    "stop_id": "osm_way_1590909186",
+    "stop_name": "Harsul T-point Bus Stop",
+    "latitude": 19.914601,
+    "longitude": 75.351848,
+    "source_url": "https://www.openstreetmap.org/way/1590909186",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "unverified",
+    "source_stop_id": "osm_way_1590909186"
+  }
+]

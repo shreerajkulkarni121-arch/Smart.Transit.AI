@@ -1,0 +1,376 @@
+[
+  {
+    "record_type": "bus_stop",
+    "raw_record": {
+      "stop_id": "osm_node_2525052339",
+      "stop_name": "",
+      "latitude": 20.0106736,
+      "longitude": 75.1958797,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/2525052339",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    "rejection_reason": "missing_stop_name",
+    "source_url": "https://www.openstreetmap.org/node/2525052339",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "rejected"
+  },
+  {
+    "record_type": "bus_stop",
+    "raw_record": {
+      "stop_id": "osm_node_2634057001",
+      "stop_name": "",
+      "latitude": 19.8739057,
+      "longitude": 75.365896,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/2634057001",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    "rejection_reason": "missing_stop_name",
+    "source_url": "https://www.openstreetmap.org/node/2634057001",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "rejected"
+  },
+  {
+    "record_type": "bus_stop",
+    "raw_record": {
+      "stop_id": "osm_node_3230899381",
+      "stop_name": "",
+      "latitude": 19.881874,
+      "longitude": 75.3256175,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/3230899381",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    "rejection_reason": "missing_stop_name",
+    "source_url": "https://www.openstreetmap.org/node/3230899381",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "rejected"
+  },
+  {
+    "record_type": "bus_stop",
+    "raw_record": {
+      "stop_id": "osm_node_4175205986",
+      "stop_name": "",
+      "latitude": 19.8768442,
+      "longitude": 75.3811473,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/4175205986",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    "rejection_reason": "missing_stop_name",
+    "source_url": "https://www.openstreetmap.org/node/4175205986",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "rejected"
+  },
+  {
+    "record_type": "bus_stop",
+    "raw_record": {
+      "stop_id": "osm_node_6522919985",
+      "stop_name": "",
+      "latitude": 20.0090077,
+      "longitude": 75.1873641,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/6522919985",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    "rejection_reason": "missing_stop_name",
+    "source_url": "https://www.openstreetmap.org/node/6522919985",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "rejected"
+  },
+  {
+    "record_type": "bus_stop",
+    "raw_record": {
+      "stop_id": "osm_node_13245032143",
+      "stop_name": "",
+      "latitude": 19.9121636,
+      "longitude": 75.2345001,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/13245032143",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    "rejection_reason": "missing_stop_name",
+    "source_url": "https://www.openstreetmap.org/node/13245032143",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "rejected"
+  },
+  {
+    "record_type": "bus_stop",
+    "raw_record": {
+      "stop_id": "osm_node_14041627420",
+      "stop_name": "",
+      "latitude": 19.8588172,
+      "longitude": 75.3430593,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14041627420",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    "rejection_reason": "missing_stop_name",
+    "source_url": "https://www.openstreetmap.org/node/14041627420",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "rejected"
+  },
+  {
+    "record_type": "bus_stop",
+    "raw_record": {
+      "stop_id": "osm_node_14046218353",
+      "stop_name": "",
+      "latitude": 19.8612133,
+      "longitude": 75.3353386,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14046218353",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    "rejection_reason": "missing_stop_name",
+    "source_url": "https://www.openstreetmap.org/node/14046218353",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "rejected"
+  },
+  {
+    "record_type": "bus_stop",
+    "raw_record": {
+      "stop_id": "osm_node_14046218379",
+      "stop_name": "",
+      "latitude": 19.8943316,
+      "longitude": 75.312671,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14046218379",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    "rejection_reason": "missing_stop_name",
+    "source_url": "https://www.openstreetmap.org/node/14046218379",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "rejected"
+  },
+  {
+    "record_type": "bus_stop",
+    "raw_record": {
+      "stop_id": "osm_node_14046229007",
+      "stop_name": "",
+      "latitude": 19.8899057,
+      "longitude": 75.3119663,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14046229007",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    "rejection_reason": "missing_stop_name",
+    "source_url": "https://www.openstreetmap.org/node/14046229007",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "rejected"
+  },
+  {
+    "record_type": "bus_stop",
+    "raw_record": {
+      "stop_id": "osm_node_14086854097",
+      "stop_name": "",
+      "latitude": 19.8455955,
+      "longitude": 75.3863989,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14086854097",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    "rejection_reason": "missing_stop_name",
+    "source_url": "https://www.openstreetmap.org/node/14086854097",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "rejected"
+  },
+  {
+    "record_type": "bus_stop",
+    "raw_record": {
+      "stop_id": "osm_node_14089349402",
+      "stop_name": "",
+      "latitude": 19.8770075,
+      "longitude": 75.3049509,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14089349402",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    "rejection_reason": "missing_stop_name",
+    "source_url": "https://www.openstreetmap.org/node/14089349402",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "rejected"
+  },
+  {
+    "record_type": "bus_stop",
+    "raw_record": {
+      "stop_id": "osm_node_14089349450",
+      "stop_name": "",
+      "latitude": 19.893592,
+      "longitude": 75.2745289,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14089349450",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    "rejection_reason": "missing_stop_name",
+    "source_url": "https://www.openstreetmap.org/node/14089349450",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "rejected"
+  },
+  {
+    "record_type": "bus_stop",
+    "raw_record": {
+      "stop_id": "osm_node_14089349452",
+      "stop_name": "",
+      "latitude": 19.8858091,
+      "longitude": 75.2871359,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14089349452",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    "rejection_reason": "missing_stop_name",
+    "source_url": "https://www.openstreetmap.org/node/14089349452",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "rejected"
+  },
+  {
+    "record_type": "bus_stop",
+    "raw_record": {
+      "stop_id": "osm_node_14089349489",
+      "stop_name": "",
+      "latitude": 19.8980319,
+      "longitude": 75.2672414,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14089349489",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    "rejection_reason": "missing_stop_name",
+    "source_url": "https://www.openstreetmap.org/node/14089349489",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "rejected"
+  },
+  {
+    "record_type": "bus_stop",
+    "raw_record": {
+      "stop_id": "osm_node_14089349511",
+      "stop_name": "",
+      "latitude": 19.8768748,
+      "longitude": 75.3047797,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14089349511",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    "rejection_reason": "missing_stop_name",
+    "source_url": "https://www.openstreetmap.org/node/14089349511",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "rejected"
+  },
+  {
+    "record_type": "bus_stop",
+    "raw_record": {
+      "stop_id": "osm_node_14089541533",
+      "stop_name": "",
+      "latitude": 19.8671445,
+      "longitude": 75.3190297,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14089541533",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    "rejection_reason": "missing_stop_name",
+    "source_url": "https://www.openstreetmap.org/node/14089541533",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "rejected"
+  },
+  {
+    "record_type": "bus_stop",
+    "raw_record": {
+      "stop_id": "osm_node_14091838772",
+      "stop_name": "",
+      "latitude": 19.8803264,
+      "longitude": 75.365191,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14091838772",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    "rejection_reason": "missing_stop_name",
+    "source_url": "https://www.openstreetmap.org/node/14091838772",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "rejected"
+  },
+  {
+    "record_type": "bus_stop",
+    "raw_record": {
+      "stop_id": "osm_node_14091838793",
+      "stop_name": "",
+      "latitude": 19.949461,
+      "longitude": 75.3566838,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14091838793",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    "rejection_reason": "missing_stop_name",
+    "source_url": "https://www.openstreetmap.org/node/14091838793",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "rejected"
+  },
+  {
+    "record_type": "bus_stop",
+    "raw_record": {
+      "stop_id": "osm_node_14091842373",
+      "stop_name": "",
+      "latitude": 19.8968298,
+      "longitude": 75.3633534,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14091842373",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    "rejection_reason": "missing_stop_name",
+    "source_url": "https://www.openstreetmap.org/node/14091842373",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "rejected"
+  },
+  {
+    "record_type": "bus_stop",
+    "raw_record": {
+      "stop_id": "osm_node_14092636542",
+      "stop_name": "",
+      "latitude": 19.8660213,
+      "longitude": 75.3494643,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14092636542",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    "rejection_reason": "missing_stop_name",
+    "source_url": "https://www.openstreetmap.org/node/14092636542",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "rejected"
+  },
+  {
+    "record_type": "bus_stop",
+    "raw_record": {
+      "stop_id": "osm_node_14098270558",
+      "stop_name": "",
+      "latitude": 19.8618228,
+      "longitude": 75.3136592,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14098270558",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    "rejection_reason": "missing_stop_name",
+    "source_url": "https://www.openstreetmap.org/node/14098270558",
+    "collected_at": "2026-12-30T09:27:23.989152+00:00",
+    "verification_status": "rejected"
+  }
+]

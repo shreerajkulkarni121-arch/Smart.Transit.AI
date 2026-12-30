@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-30T09:37:42.916393+00:00",
+  "city": "Chhatrapati Sambhajinagar",
+  "source": "OpenStreetMap Overpass API",
+  "mode": "commit",
+  "total_fetched": 58,
+  "after_clean_transport_data": 36,
+  "rejected_by_cleaner": 22,
+  "cleaner_duplicates": 0,
+  "skipped_outside_or_nearby_dup": 2,
+  "ready_for_supabase": 34,
+  "supabase_table_accessible": true,
+  "supabase_existing_rows_before": 0,
+  "inserted_into_supabase": 34,
+  "skipped_already_in_supabase": 0,
+  "sample_ready_stops": [
+    {
+      "name": "Railway Station",
+      "latitude": 19.860533,
+      "longitude": 75.310704,
+      "city": "Chhatrapati Sambhajinagar"
+    },
+    {
+      "name": "Shendra Stop",
+      "latitude": 19.865661,
+      "longitude": 75.471069,
+      "city": "Chhatrapati Sambhajinagar"
+    },
+    {
+      "name": "Agrasen Chowk",
+      "latitude": 19.874518,
+      "longitude": 75.362663,
+      "city": "Chhatrapati Sambhajinagar"
+    },
+    {
+      "name": "Harsul T-point Bus Stop",
+      "latitude": 19.914579,
+      "longitude": 75.351866,
+      "city": "Chhatrapati Sambhajinagar"
+    },
+    {
+      "name": "Daulatabad",
+      "latitude": 19.939473,
+      "longitude": 75.21997,
+      "city": "Chhatrapati Sambhajinagar"
+    }
+  ]
+}

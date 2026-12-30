@@ -1,0 +1,586 @@
+{
+  "bus_stops": [
+    {
+      "stop_id": "osm_node_2525052339",
+      "stop_name": "",
+      "latitude": 20.0106736,
+      "longitude": 75.1958797,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/2525052339",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_2633282439",
+      "stop_name": "Railway Station",
+      "latitude": 19.8605325,
+      "longitude": 75.3107041,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/2633282439",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_2633517184",
+      "stop_name": "shendra stop",
+      "latitude": 19.865661,
+      "longitude": 75.4710687,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/2633517184",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_2634057001",
+      "stop_name": "",
+      "latitude": 19.8739057,
+      "longitude": 75.365896,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/2634057001",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_2634057002",
+      "stop_name": "Agrasen Chowk",
+      "latitude": 19.8745181,
+      "longitude": 75.3626631,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/2634057002",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_3230899381",
+      "stop_name": "",
+      "latitude": 19.881874,
+      "longitude": 75.3256175,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/3230899381",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_3306485711",
+      "stop_name": "harsul t-point bus stop",
+      "latitude": 19.9145788,
+      "longitude": 75.3518665,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/3306485711",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_4133870462",
+      "stop_name": "Daulatabad",
+      "latitude": 19.9394732,
+      "longitude": 75.2199704,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/4133870462",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_4175205986",
+      "stop_name": "",
+      "latitude": 19.8768442,
+      "longitude": 75.3811473,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/4175205986",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_4293342347",
+      "stop_name": "Easy Day Mall",
+      "latitude": 19.8574458,
+      "longitude": 75.3362063,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/4293342347",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_4849889323",
+      "stop_name": "Jeep to Ellora etc",
+      "latitude": 19.8726072,
+      "longitude": 75.3138255,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/4849889323",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_6522919985",
+      "stop_name": "",
+      "latitude": 20.0090077,
+      "longitude": 75.1873641,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/6522919985",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_7668768667",
+      "stop_name": "Easy Day Mall Bus Stop",
+      "latitude": 19.8576887,
+      "longitude": 75.3358197,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/7668768667",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_13244930879",
+      "stop_name": "Kotla Colony",
+      "latitude": 19.8722278,
+      "longitude": 75.3242245,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/13244930879",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_13244987645",
+      "stop_name": "Godavari Patbandhare",
+      "latitude": 19.8759129,
+      "longitude": 75.3425589,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/13244987645",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_13245032143",
+      "stop_name": "",
+      "latitude": 19.9121636,
+      "longitude": 75.2345001,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/13245032143",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_13245032804",
+      "stop_name": "Nagar Naka",
+      "latitude": 19.8767165,
+      "longitude": 75.2998333,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/13245032804",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_13245033254",
+      "stop_name": "Nagar Naka",
+      "latitude": 19.8763467,
+      "longitude": 75.3014464,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/13245033254",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_13246290050",
+      "stop_name": "Dhoot Hospital",
+      "latitude": 19.8717053,
+      "longitude": 75.3871077,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/13246290050",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_13246292160",
+      "stop_name": "Airport",
+      "latitude": 19.8695431,
+      "longitude": 75.3965693,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/13246292160",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_13246323845",
+      "stop_name": "Sanya Nagar",
+      "latitude": 19.8724403,
+      "longitude": 75.3806887,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/13246323845",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14040965702",
+      "stop_name": "Pir Bazar",
+      "latitude": 19.8620925,
+      "longitude": 75.3279286,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14040965702",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14041611586",
+      "stop_name": "CIDCO",
+      "latitude": 19.8740814,
+      "longitude": 75.3672486,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14041611586",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14041627420",
+      "stop_name": "",
+      "latitude": 19.8588172,
+      "longitude": 75.3430593,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14041627420",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14041627514",
+      "stop_name": "Jawahar Nagar",
+      "latitude": 19.8649267,
+      "longitude": 75.3486741,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14041627514",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14046218353",
+      "stop_name": "",
+      "latitude": 19.8612133,
+      "longitude": 75.3353386,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14046218353",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14046218379",
+      "stop_name": "",
+      "latitude": 19.8943316,
+      "longitude": 75.312671,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14046218379",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14046218388",
+      "stop_name": "Kalda Corner",
+      "latitude": 19.8704465,
+      "longitude": 75.3360359,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14046218388",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14046218396",
+      "stop_name": "Mahavir Chowk",
+      "latitude": 19.8738679,
+      "longitude": 75.3161192,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14046218396",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14046229007",
+      "stop_name": "",
+      "latitude": 19.8899057,
+      "longitude": 75.3119663,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14046229007",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14046229010",
+      "stop_name": "Mill Corner",
+      "latitude": 19.8848918,
+      "longitude": 75.3175719,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14046229010",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14048000517",
+      "stop_name": "Sutgirni Chowk",
+      "latitude": 19.8590431,
+      "longitude": 75.3461499,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14048000517",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14086854097",
+      "stop_name": "",
+      "latitude": 19.8455955,
+      "longitude": 75.3863989,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14086854097",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14087470131",
+      "stop_name": "Agrasen Chowk",
+      "latitude": 19.8749546,
+      "longitude": 75.3612825,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14087470131",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14087893608",
+      "stop_name": "High Court",
+      "latitude": 19.8747205,
+      "longitude": 75.3594449,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14087893608",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14087893622",
+      "stop_name": "High Court",
+      "latitude": 19.8749798,
+      "longitude": 75.3584637,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14087893622",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14087893625",
+      "stop_name": "Seven Hill",
+      "latitude": 19.8741568,
+      "longitude": 75.3521877,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14087893625",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14089349402",
+      "stop_name": "",
+      "latitude": 19.8770075,
+      "longitude": 75.3049509,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14089349402",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14089349409",
+      "stop_name": "Doodh Dairy",
+      "latitude": 19.8747736,
+      "longitude": 75.3335534,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14089349409",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14089349450",
+      "stop_name": "",
+      "latitude": 19.893592,
+      "longitude": 75.2745289,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14089349450",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14089349452",
+      "stop_name": "",
+      "latitude": 19.8858091,
+      "longitude": 75.2871359,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14089349452",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14089349489",
+      "stop_name": "",
+      "latitude": 19.8980319,
+      "longitude": 75.2672414,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14089349489",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14089349511",
+      "stop_name": "",
+      "latitude": 19.8768748,
+      "longitude": 75.3047797,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14089349511",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14089541533",
+      "stop_name": "",
+      "latitude": 19.8671445,
+      "longitude": 75.3190297,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14089541533",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14089978921",
+      "stop_name": "Godavari Patbandhare",
+      "latitude": 19.8762264,
+      "longitude": 75.3426016,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14089978921",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14091838740",
+      "stop_name": "SBOA School",
+      "latitude": 19.9107995,
+      "longitude": 75.3529529,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14091838740",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14091838743",
+      "stop_name": "Jaiswal Hall Chowk",
+      "latitude": 19.9050405,
+      "longitude": 75.3568669,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14091838743",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14091838772",
+      "stop_name": "",
+      "latitude": 19.8803264,
+      "longitude": 75.365191,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14091838772",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14091838793",
+      "stop_name": "",
+      "latitude": 19.949461,
+      "longitude": 75.3566838,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14091838793",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14091842309",
+      "stop_name": "Jaiswal Hall Chowk",
+      "latitude": 19.904315,
+      "longitude": 75.3577046,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14091842309",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14091842353",
+      "stop_name": "Wockhardt Chowk",
+      "latitude": 19.886619,
+      "longitude": 75.3653318,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14091842353",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14091842373",
+      "stop_name": "",
+      "latitude": 19.8968298,
+      "longitude": 75.3633534,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14091842373",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14092636542",
+      "stop_name": "",
+      "latitude": 19.8660213,
+      "longitude": 75.3494643,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14092636542",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14094053722",
+      "stop_name": "Shanoor Miya Darga",
+      "latitude": 19.8586994,
+      "longitude": 75.3345541,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14094053722",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_node_14098270558",
+      "stop_name": "",
+      "latitude": 19.8618228,
+      "longitude": 75.3136592,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/node/14098270558",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_way_257968859",
+      "stop_name": "Aurangabad Central Bus Station",
+      "latitude": 19.8809914,
+      "longitude": 75.3167099,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/way/257968859",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_way_452849738",
+      "stop_name": "CIDCO Bus Station",
+      "latitude": 19.875452,
+      "longitude": 75.3670818,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/way/452849738",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    },
+    {
+      "stop_id": "osm_way_1590909186",
+      "stop_name": "harsul t-point bus stop",
+      "latitude": 19.9146012,
+      "longitude": 75.351848,
+      "city": "Chhatrapati Sambhajinagar",
+      "source_url": "https://www.openstreetmap.org/way/1590909186",
+      "collected_at": "2026-12-30T09:27:23.989152+00:00",
+      "verification_status": "unverified"
+    }
+  ],
+  "bus_routes": [],
+  "route_stops": []
+}

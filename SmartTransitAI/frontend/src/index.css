@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Ensure Leaflet map containers stack cleanly under sticky navbar */
+.leaflet-container {
+  z-index: 1;
+  font-family: inherit;
+}
